@@ -1,0 +1,4 @@
+# Sensible :
+.env
+# Lourd :
+node_modules
